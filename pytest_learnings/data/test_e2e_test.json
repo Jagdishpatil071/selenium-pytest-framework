@@ -1,0 +1,18 @@
+{
+ "data": [
+    { "userEmail" : "rahulshettyacademy",
+        "password" : "learning",
+        "productName": "Blackberry"
+        
+    },
+
+    { "userEmail" : "rahulshettyacaemy",
+        "password" : "learning",
+        "productName": "Samsung Note 8"
+        
+    }
+
+
+ ]
+
+}
