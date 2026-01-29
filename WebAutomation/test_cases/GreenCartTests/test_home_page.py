@@ -17,7 +17,7 @@ from page_objects.GreenCartPage.open_cart import OpenCart
 #     cart_page = OpenCart(OpenCart)
 
 #     self.search_product("Cucumber")
-#     time.sleep(10)
+#     time.sleep(13)
 
 def test_search_product(driver):
     cart_page = OpenCart(driver)
